@@ -1,0 +1,13 @@
+{
+  "counts": {
+    "MA": 7,
+    "RSI": 0,
+    "MACD": 0
+  },
+  "rewards": {
+    "MA": -2.2950000000000004,
+    "RSI": 0.0,
+    "MACD": 0.0
+  },
+  "total_rounds": 4
+}

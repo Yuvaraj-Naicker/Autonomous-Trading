@@ -1,0 +1,7 @@
+yfinance
+pandas
+numpy
+streamlit
+ollama
+plotly
+sqlite3
